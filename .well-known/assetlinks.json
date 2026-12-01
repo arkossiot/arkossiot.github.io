@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.arkossiot.calendrieravent",
+        "sha256_cert_fingerprints": ["88:10:11:DF:07:18:F1:D1:6D:CB:C5:CB:46:89:11:6F:18:34:AD:C3:01:08:35:EE:8D:25:92:63:42:D7:FE:03"]
+      }
+    }]
